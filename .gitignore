@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/
+.env
+Ai-Model/people.db
+Ai-Model/faces/*
+!Ai-Model/faces/.gitkeep
